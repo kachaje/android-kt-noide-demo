@@ -4,10 +4,10 @@ plugins {
 
 
 android {
-    namespace 'com.example.noide'
+    namespace 'com.example.helloworld'
     compileSdk 34
     defaultConfig {
-        applicationId "com.example.noide"
+        applicationId "com.example.helloworld"
         minSdk 24
         targetSdk 34
         versionCode 1
